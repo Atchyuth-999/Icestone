@@ -1,0 +1,6 @@
+{
+  "name": "Scoop Society",
+  "description": "Scoop Society — A playful, colourful artisanal ice cream store showcasing handcrafted flavours, sundaes, milkshakes, and seasonal scoops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
